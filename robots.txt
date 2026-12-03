@@ -17,3 +17,5 @@ Allow: /
 # Google's own app-ads.txt fetcher
 User-agent: Googlebot
 Allow: /
+
+Sitemap: https://tsangtp.github.io/sitemap.xml

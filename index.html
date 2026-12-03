@@ -6,6 +6,43 @@
 <title>今晚吃什麼 · 餐廳輪盤 — Dinner Roulette</title>
 <meta name="description" content="今晚吃什麼 · 餐廳輪盤 — 選擇困難救星。開啟定位，轉一次輪盤，從附近餐廳裡隨機抽一間。">
 <link rel="canonical" href="https://tsangtp.github.io/">
+<!--
+  SEO 結構化資料（2026-12-03）：帮助 Google 理解呢個站有兩個產品版本，
+  並把 App 版直接關聯到 App Store 页面。SoftwareApplication 用响應 App 版，
+  WebApplication 用响應免安裝網頁版。
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "今晚吃什麼 · 餐廳輪盤",
+      "alternateName": "Dinner Roulette",
+      "operatingSystem": "iOS",
+      "applicationCategory": "LifestyleApplication",
+      "url": "https://apps.apple.com/hk/app/id6819780356",
+      "installUrl": "https://apps.apple.com/hk/app/id6819780356",
+      "description": "轉一次輪盤，從附近餐廳隨機抽一間。可按距離、菜系、價位同營業狀態篩選，收藏愛店同翻看抽籤紀錄。",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "HKD"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Dinner Roulette · 今晚吃什麼 (Web)",
+      "url": "https://nearby-restaurant.pages.dev/",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Any modern web browser",
+      "description": "免安裝、免註冊，瀏覽器開啟即可隨機抽出附近餐廳。支援繁中、简中、英文、日文、韓文、西班牙文同法文。",
+      "isAccessibleForFree": true,
+      "inLanguage": ["zh-Hant", "zh-Hans", "en", "ja", "ko", "es", "fr"]
+    }
+  ]
+}
+</script>
 <style>
   :root {
     --bg: #ffffff;
